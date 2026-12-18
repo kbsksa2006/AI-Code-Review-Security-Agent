@@ -1,0 +1,6 @@
+requests
+fastapi
+uvicorn
+anthropic
+bandit
+ruff
